@@ -1,0 +1,164 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOHRRg+mic0P6MVuirmJxrZ",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Indhusri21/Value_added_course/blob/main/Tasks\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 3,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DwhCT3v7Ihtp",
+        "outputId": "41bd3217-81cc-4218-f4b5-54b8d29e299c"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Name: Indhu Sri.P\n",
+            "Age: 18\n",
+            "Department: B.Tech AI&DS\n",
+            "College: KGISL INSTITUTE OF TECHNOLOGY\n"
+          ]
+        }
+      ],
+      "source": [
+        "name = \"Indhu Sri.P\"\n",
+        "age = 18\n",
+        "dep = \"B.Tech AI&DS\"\n",
+        "college = \"KGISL INSTITUTE OF TECHNOLOGY\"\n",
+        "\n",
+        "print(\"Name:\", name)\n",
+        "print(\"Age:\", age)\n",
+        "print(\"Department:\", dep)\n",
+        "print(\"College:\", college)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = [\"10\",\"20\",\"30\"]\n",
+        "print(\"***\".join(num))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qJkmFxraQmGQ",
+        "outputId": "6df89511-821d-4880-bd7a-f0447ef7baff"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "10***20***30\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "for i in range(1,21):\n",
+        "  print(i, end=\" \")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nooDKlwHjYLT",
+        "outputId": "125c3b01-6748-4845-f240-17279f090282"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 "
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"Indhu Sri.P\"\n",
+        "roll =\"25UAD138\"\n",
+        "python= 95.50\n",
+        "java= 98.99\n",
+        "maths = 100.00\n",
+        "total = python + java + maths\n",
+        "print(\"--STUDENT MARKSHEET--\")\n",
+        "print(f\"Name: {name}\")\n",
+        "print(f\"Roll no: {roll}\")\n",
+        "print(\"----------------------\")\n",
+        "print(f\"Python: {python:.2f}\")\n",
+        "print(f\"Java: {java:.2f}\")\n",
+        "print(f\"Maths: {maths:.2f}\")\n",
+        "print(f\"Total Marks: {total:.2f}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "d8RmcQQGkamY",
+        "outputId": "895ed4a7-6ed7-4c03-8670-f886d47261df"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "--STUDENT MARKSHEET--\n",
+            "Name: Indhu Sri.P\n",
+            "Roll no: 25UAD138\n",
+            "----------------------\n",
+            "Python: 95.50\n",
+            "Java: 98.99\n",
+            "Maths: 100.00\n",
+            "Total Marks: 294.49\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "Gmn50RBln1Ln"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
